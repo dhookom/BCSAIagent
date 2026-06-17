@@ -2,10 +2,13 @@
 
 Multi-agent GenAI capstone project for banking customer support workflows.
 
+Banking Customer Support AI Agent using Multi-Agent Architecture.
+
 ## Setup
 
 ```bash
-cd /Users/davidhookom/Documents/cursor_projects/CapStone1
+git clone https://github.com/dhookom/BCSAIagent.git
+cd BCSAIagent
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -36,8 +39,8 @@ Or without activating the venv:
 ## Verify Environment
 
 ```bash
-which python    # should end with CapStone1/.venv/bin/python
-which streamlit # should end with CapStone1/.venv/bin/streamlit
+which python    # should end with .venv/bin/python
+which streamlit # should end with .venv/bin/streamlit
 python -c "import openai; print(openai.__version__)"
 ```
 
